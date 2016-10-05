@@ -150,7 +150,7 @@ pp
 
 pp
 
-## TDB
+## Tbd
 * replace rhea base url
 
 ####Request Format
