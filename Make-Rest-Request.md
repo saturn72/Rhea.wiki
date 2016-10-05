@@ -10,4 +10,4 @@ There are some missing resources. Please refer to the [To be Done](#to-be-done) 
 ##Request Format
 |Description|HTTP Method|Format|Comments|Examples|
 |---|---|---|---|---|
-Gets all resource items as published by resource provider| GET | **\<rhea_base_url\>/resources/\<resource_provider_name\>/\<resource_name\>**| |This example gets all **Saturn72** repositories: \<rhea_base_url\>/saturn72/repositories|
+Gets all resource items as published by resource provider| GET | **\<rhea_base_url\>/resource/\<resource_provider_name\>/\<resource_name\>**| |This example gets all **Saturn72** repositories: \<rhea_base_url\>/saturn72/repositories|
