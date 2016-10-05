@@ -1,8 +1,9 @@
 This page describes how to create rest request to resource.
 
 ##Note:
-there are some missing resources. Please refer to the [tdb](#tbd) section for more details.
 
+there are some missing resources. Please refer to the [tbd](#tbd) for more details.
+
 pp
 
 pp
@@ -149,7 +150,7 @@ pp
 
 pp
 
-### TDB (#tbd)
+### TDB
 * replace rhea base url
 
 ####Request Format
