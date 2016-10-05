@@ -2,7 +2,7 @@ This page describes how to create rest request to resource.
 
 ##Note:
 
-there are some missing resources. Please refer to the [tbd](#tbd) for more details.
+there are some missing resources. Please refer to the [To be Done](#to-be-done) for more details.
 
 pp
 
@@ -150,7 +150,7 @@ pp
 
 pp
 
-## Tbd
+## To be Done
 * replace rhea base url
 
 ####Request Format
