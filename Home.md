@@ -1,2 +1,2 @@
-[[Getting Started With Rhea]]
-[[Make Rest Request]]
+* [[Getting Started With Rhea]]
+* [[Make Rest Request]]
